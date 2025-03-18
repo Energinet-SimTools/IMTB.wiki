@@ -1,9 +1,9 @@
 # Immitance Measurement ToolBox Wiki
 
-[Implementation Principles](https://github.com/Energinet-SimTools/IMTB/wiki/Implementation-Principles)
+[1. Implementation Principles](https://github.com/Energinet-SimTools/IMTB/wiki/1.-Implementation-Principles)
 
-[User Manual](https://github.com/Energinet-SimTools/IMTB/wiki/User-Manual)
+[2. User Manual](https://github.com/Energinet-SimTools/IMTB/wiki/2.-User-Manual)
 
-[Examples](https://github.com/Energinet-SimTools/IMTB/wiki/Examples)
+[3. Examples](https://github.com/Energinet-SimTools/IMTB/wiki/3.-Examples)
 
-[FAQ](https://github.com/Energinet-SimTools/IMTB/wiki/FAQ)
+[4. Frequently Asked Questions](https://github.com/Energinet-SimTools/IMTB/wiki/4.-Frequently-Asked-Questions)
